@@ -5,6 +5,11 @@ Change log
 
 * Update dependency balena-io/balena-cli to v22 [balena-renovate[bot]]
 
+# v3.0.97
+## (2026-12-01)
+
+* Update dependency balena-io/balena-cli to v25.3.0 [balena-renovate[bot]]
+
 # v3.0.96
 ## (2026-11-30)
 
