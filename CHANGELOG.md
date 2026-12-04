@@ -5,6 +5,11 @@ Change log
 
 * Update dependency balena-io/balena-cli to v22 [balena-renovate[bot]]
 
+# v3.0.100
+## (2026-12-04)
+
+* Update alpine Docker tag to v3.25 [balena-renovate[bot]]
+
 # v3.0.99
 ## (2026-12-03)
 
