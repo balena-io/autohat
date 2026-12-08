@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency balena-io/balena-cli to v25.3.3
+      hash: 3b2894b90f2a4e568a34d2f79cd85d06f8a1910d
+      body: |
+        Update balena-io/balena-cli from 25.3.2 to 25.3.3
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.0.102
+  title: ""
+  date: 2026-12-08T11:54:29.808Z
+- commits:
     - subject: Update alpine:3.25 Docker digest to 6944791
       hash: dcd9a9c308a6c7d218c5f338d07f4b2f6f0017cd
       body: |
