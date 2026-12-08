@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update python:3.15-slim-trixie Docker digest to 61aca6f
+      hash: 2dd58e427d92c7fe11d22ae39cc64c790bcb77c2
+      body: |
+        Update python
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.0.103
+  title: ""
+  date: 2026-12-08T23:52:45.308Z
+- commits:
     - subject: Update dependency balena-io/balena-cli to v25.3.3
       hash: 3b2894b90f2a4e568a34d2f79cd85d06f8a1910d
       body: |
