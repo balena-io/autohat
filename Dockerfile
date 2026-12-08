@@ -5,7 +5,7 @@ FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25d
 ARG TARGETARCH
 
 # renovate: datasource=github-releases depName=balena-io/balena-cli
-ARG BALENA_CLI_VERSION=v25.3.2
+ARG BALENA_CLI_VERSION=v25.3.3
 
 WORKDIR /opt
 
