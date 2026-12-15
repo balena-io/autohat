@@ -5,6 +5,11 @@ Change log
 
 * Update dependency balena-io/balena-cli to v22 [balena-renovate[bot]]
 
+# v3.0.106
+## (2026-12-15)
+
+* Update pre-commit hook MarketSquare/robotframework-robocop to v9.5.1 [balena-renovate[bot]]
+
 # v3.0.105
 ## (2026-12-11)
 

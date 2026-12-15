@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update pre-commit hook MarketSquare/robotframework-robocop to v9.5.1
+      hash: 1a543b013a4949033a84ed874308b3a473a6e289
+      body: |
+        Update MarketSquare/robotframework-robocop from 9.4.0 to 9.5.1
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.0.106
+  title: ""
+  date: 2026-12-15T01:06:57.835Z
+- commits:
     - subject: Update python:3.15-slim-trixie Docker digest to b70a7fb
       hash: 24e58b843f6b9de4345befdfcda7ee5223f655ca
       body: |
