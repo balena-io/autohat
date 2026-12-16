@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update alpine:3.25 Docker digest to 5cae533
+      hash: 83cde11970abc0b5431cb73f8474f5ad4b0abad8
+      body: |
+        Update alpine
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.0.107
+  title: ""
+  date: 2026-12-16T02:53:04.215Z
+- commits:
     - subject: Update pre-commit hook MarketSquare/robotframework-robocop to v9.5.1
       hash: 1a543b013a4949033a84ed874308b3a473a6e289
       body: |
