@@ -5,6 +5,12 @@ Change log
 
 * Update dependency balena-io/balena-cli to v22 [balena-renovate[bot]]
 
+# v3.1.0
+## (2026-12-22)
+
+* Stream: add optional stderr parameter [Carlo Miguel F. Cruz]
+* Retry device log stream on CLI exit [Carlo Miguel F. Cruz]
+
 # v3.0.110
 ## (2026-12-19)
 

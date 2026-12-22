@@ -1,4 +1,36 @@
 - commits:
+    - subject: "Stream: add optional stderr parameter"
+      hash: a15ea1b19c845b44501556cc6b9cf8b8db886f83
+      body: |
+        Add an optional stderr argument to the Stream keyword using
+        Robot Framework 6.1+ combined embedded/normal arguments.
+        Defaults to DEVNULL so existing callers are unaffected.
+        Consumers can pass a file path to capture balena-cli errors.
+      footer:
+        Change-type: minor
+        change-type: minor
+      author: Carlo Miguel F. Cruz
+      nested: []
+    - subject: Retry device log stream on CLI exit
+      hash: de977f8aca1182e3e4492d4dd62ef3ae51fcdf12
+      body: |
+        The cloud path of `balena device logs --tail` has no reconnection
+        logic. If the CLI exits (e.g. connection drop while the device is
+        still booting), the log file stays empty and the caller's content
+        check fails with no visible cause.
+
+        Wrap the command in a retry loop so the stream restarts
+        automatically if the CLI process exits. The caller can still
+        terminate the handle normally via Wait For Process.
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: Carlo Miguel F. Cruz
+      nested: []
+  version: 3.1.0
+  title: ""
+  date: 2026-12-22T18:25:57.995Z
+- commits:
     - subject: Update python:3.15-slim-trixie Docker digest to 614f360
       hash: 191fdadcd0750aae630073fc7be37ef3f8e1cd02
       body: |
