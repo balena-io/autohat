@@ -216,7 +216,9 @@ Stream "${device_uuid}" logs to "${device_log}"
     ...    Wait For Process    handle=${process}    timeout=1    on_timeout=terminate
     ...    Remove File    "${TEMPDIR}/${some_device_uuid}.log"
     ...    File Should Not Exist    "${TEMPDIR}/${some_device_uuid}.log"
-    ${handle} =    Start Process    balena device logs --tail ${device_uuid}    stdout=${device_log}    shell=yes
+    ${handle} =    Start Process
+    ...    while true; do balena device logs --tail ${device_uuid}; sleep 2; done
+    ...    stdout=${device_log}    shell=yes
     Wait Until Keyword Succeeds    60x    1s    File Should Exist    ${device_log}
     RETURN    ${handle}
 
