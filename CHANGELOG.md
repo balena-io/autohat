@@ -5,6 +5,11 @@ Change log
 
 * Update dependency balena-io/balena-cli to v22 [balena-renovate[bot]]
 
+# v3.1.1
+## (2026-12-23)
+
+* Update python:3.15-slim-trixie Docker digest to 0f67aa5 [balena-renovate[bot]]
+
 # v3.1.0
 ## (2026-12-22)
 

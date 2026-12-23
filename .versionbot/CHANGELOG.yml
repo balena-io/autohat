@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update python:3.15-slim-trixie Docker digest to 0f67aa5
+      hash: 3e4565938bd456de9eb3e17626845e0c27f468c0
+      body: |
+        Update python
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.1.1
+  title: ""
+  date: 2026-12-23T14:53:00.510Z
+- commits:
     - subject: "Stream: add optional stderr parameter"
       hash: a15ea1b19c845b44501556cc6b9cf8b8db886f83
       body: |
